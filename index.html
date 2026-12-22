@@ -33,8 +33,8 @@
   .hd{display:flex; align-items:center; gap:10px; margin:0 0 10px;}
   .num{flex:0 0 auto; width:34px; height:34px; border-radius:50%; color:#fff; font-weight:800; font-size:17px; display:flex; align-items:center; justify-content:center;}
   .hd h2{font-size:20px; margin:0; line-height:1.2; letter-spacing:-.1px;}
-  .c1 .num{background:var(--ch);} .c2 .num{background:var(--sub);} .c3 .num{background:var(--beta);} .c4 .num{background:#e65100;} .c5 .num{background:#37474f;}
-  .c1 .tag{background:#ffb300;} .c2 .tag{background:#00897b;} .c3 .tag{background:#7b1fa2;} .c4 .tag{background:#e65100;} .c5 .tag{background:#546e7a;}
+  .c1 .num{background:var(--ch);} .c2 .num{background:var(--sub);} .c3 .num{background:var(--beta);} .c4 .num{background:#e65100;} .c5 .num{background:#37474f;} .c6 .num{background:#2e7d32;} .c7 .num{background:#6d4c41;} .c8 .num{background:#ad1457;}
+  .c1 .tag{background:#ffb300;} .c2 .tag{background:#00897b;} .c3 .tag{background:#7b1fa2;} .c4 .tag{background:#e65100;} .c5 .tag{background:#546e7a;} .c6 .tag{background:#43a047;} .c7 .tag{background:#8d6e63;} .c8 .tag{background:#d81b60;}
   .tag{display:inline-block; font-size:11px; letter-spacing:1px; font-weight:800; color:#fff; padding:3px 9px; border-radius:999px; vertical-align:2px;}
   p{margin:8px 0; font-size:17px;}
   .m{font-size:17.5px; line-height:1.6; letter-spacing:.1px;}
@@ -101,9 +101,9 @@
   <header class="top">
     <span class="kicker">ROUND 1 REVISION · LISTEN</span>
     <h1>Round 1 — Cayley–Hamilton and substitution</h1>
-    <p class="how"><b>Tap play, put the phone down, walk.</b> All eight blocks read in order, straight through. The line being read lights up as it goes.</p>
-    <button class="allbtn" id="playAll"><span id="allIcon">▶</span><span id="allLabel">Play all eight blocks</span></button>
-    <p class="meta" id="totalMeta">Eight blocks</p>
+    <p class="how"><b>Tap play, put the phone down, walk.</b> All eleven blocks read in order, straight through. The line being read lights up as it goes.</p>
+    <button class="allbtn" id="playAll"><span id="allIcon">▶</span><span id="allLabel">Play all eleven blocks</span></button>
+    <p class="meta" id="totalMeta">Eleven blocks</p>
   </header>
 
   <!-- 1 -->
@@ -473,6 +473,204 @@
     <button class="play" data-play="7"><span>&#9654;</span> Play block 8 <span class="dur" data-dur="7"></span></button>
   </section>
 
+  <!-- 9 -->
+  <section class="blk c6" id="b9" data-i="8">
+    <div class="hd"><span class="num">9</span><h2>The log integral</h2></div>
+
+    <div class="hl" id="b9-l1">
+      <p class="qline"><b>Q.6 a)</b> &nbsp;Evaluate &nbsp;&int;<sub>0</sub><sup>1</sup> (x log x)<sup>3</sup> dx &nbsp;<b>(5)</b></p>
+      <p class="src">Summer 26 Q.6 a). Winter 24 sets the identical question as Q.6 b).</p>
+      <p class="sol">Sol.</p>
+    </div>
+
+    <div class="box hl" id="b9-l2">
+      <span class="tag">THE CLICK</span>
+      <p class="m" style="margin:8px 0 0"><b>You never integrate a log. You delete it.</b> Put x = e<sup>&minus;t</sup>: the log becomes &minus;t, a plain power, and what is left is a Gamma.</p>
+      <p class="m"><b>Count the minus signs.</b> One from (log x)<sup>3</sup>, one from dx, one from the limits turning over. Three minuses, so the answer is negative.</p>
+    </div>
+
+    <div class="hl" id="b9-l3">
+      <p class="step">Step 1. Substitute</p>
+      <p class="calc">x = e<sup>&minus;t</sup> &nbsp;&rarr;&nbsp; log x = &minus;t &nbsp;,&nbsp; dx = &minus;e<sup>&minus;t</sup> dt</p>
+      <p class="calc">x<sup>3</sup> = e<sup>&minus;3t</sup> &nbsp;,&nbsp; (log x)<sup>3</sup> = &minus;t<sup>3</sup></p>
+    </div>
+
+    <div class="hl" id="b9-l4">
+      <p class="step">Step 2. The limits</p>
+      <p class="calc">x = 1 &rarr; t = 0 &nbsp;&nbsp;;&nbsp;&nbsp; x = 0 &rarr; t = &infin;</p>
+      <p class="calc">&int;<sub>0</sub><sup>1</sup> &rarr; &int;<sub>&infin;</sub><sup>0</sup> = &minus;&int;<sub>0</sub><sup>&infin;</sup></p>
+    </div>
+
+    <div class="hl" id="b9-l5">
+      <p class="step">Step 3. Collect</p>
+      <p class="calc">e<sup>&minus;3t</sup> &middot; (&minus;t<sup>3</sup>) &middot; (&minus;e<sup>&minus;t</sup> dt) = t<sup>3</sup> e<sup>&minus;4t</sup> dt</p>
+      <p class="calc">&there4; &int;<sub>0</sub><sup>1</sup> (x log x)<sup>3</sup> dx = &minus;&int;<sub>0</sub><sup>&infin;</sup> t<sup>3</sup> e<sup>&minus;4t</sup> dt</p>
+    </div>
+
+    <div class="hl" id="b9-l6">
+      <p class="step">Step 4. Count the minus signs</p>
+      <p class="calc">(log x)<sup>3</sup> &rarr; one minus &nbsp;&middot;&nbsp; dx &rarr; one minus &nbsp;&middot;&nbsp; limits &rarr; one minus</p>
+      <p class="calc">the first two cancel, the third survives &rarr; <b>the answer is negative</b></p>
+    </div>
+
+    <div class="hl" id="b9-l7">
+      <p class="step">Step 5. The Gamma</p>
+      <p class="calc">&int;<sub>0</sub><sup>&infin;</sup> t<sup>3</sup> e<sup>&minus;4t</sup> dt = &Gamma;(4) / 4<sup>4</sup> = 3! / 256 = 6/256</p>
+      <p class="calc" style="margin-top:8px">&there4; <span class="fin">&int;<sub>0</sub><sup>1</sup> (x log x)<sup>3</sup> dx = &minus;6/256 = &minus;3/128</span></p>
+      <p class="src">The rule underneath: &int;<sub>0</sub><sup>&infin;</sup> t<sup>n</sup> e<sup>&minus;at</sup> dt = &Gamma;(n+1)/a<sup>n+1</sup>. Same thing with the signs already counted: &int;<sub>0</sub><sup>1</sup> x<sup>a</sup>(log x)<sup>n</sup> dx = (&minus;1)<sup>n</sup> n!/(a+1)<sup>n+1</sup>.</p>
+    </div>
+
+    <div class="hl" id="b9-l8">
+      <p class="step">Your turn</p>
+      <p class="qline"><b>Not a printed question.</b> &nbsp;Evaluate &nbsp;&int;<sub>0</sub><sup>1</sup> x<sup>2</sup> (log x)<sup>2</sup> dx &nbsp;<b>(5)</b></p>
+      <p class="src">Same method with an even power of the log, so it tests the sign rule. Do it on paper now, then check the strip below.</p>
+    </div>
+
+    <div class="hl" id="b9-l9">
+      <p class="step">Answer strip</p>
+      <p class="calc">x = e<sup>&minus;t</sup> &rarr; &int;<sub>0</sub><sup>&infin;</sup> t<sup>2</sup> e<sup>&minus;3t</sup> dt = &Gamma;(3)/3<sup>3</sup> = 2/27</p>
+      <p class="calc">(log x)<sup>2</sup> gives no minus, dx gives one, the limits give one: two minuses cancel</p>
+      <p class="calc" style="margin-top:8px">&there4; <span class="fin">&int;<sub>0</sub><sup>1</sup> x<sup>2</sup> (log x)<sup>2</sup> dx = 2/27</span></p>
+    </div>
+
+    <button class="play" data-play="8"><span>&#9654;</span> Play block 9 <span class="dur" data-dur="8"></span></button>
+  </section>
+
+  <!-- 10 -->
+  <section class="blk c7" id="b10" data-i="9">
+    <div class="hd"><span class="num">10</span><h2>The full Fourier series</h2></div>
+
+    <div class="hl" id="b10-l1">
+      <p class="qline"><b>Q.4 a)</b> &nbsp;Find the Fourier Series with period 2 to represent the function, f(x) = 2x &minus; x<sup>2</sup> in the interval (0, 2). &nbsp;<b>(5)</b></p>
+      <p class="src">Summer 26 Q.4 a). Winter 24 Q.3 a) sets it word for word. Winter 25 Q.4 b) is x<sup>3</sup> on (&minus;&pi;, &pi;), the odd case.</p>
+      <p class="sol">Sol.</p>
+    </div>
+
+    <div class="box hl" id="b10-l2">
+      <span class="tag">THE CLICK</span>
+      <p class="m" style="margin:8px 0 0"><b>One formula, three integrals, and the interval decides the numbers.</b> Period 2L, angle n&pi;x/L, and every coefficient carries 1/L in front.</p>
+      <p class="m"><b>Check symmetry before you integrate.</b> Odd on a symmetric interval &rarr; a<sub>0</sub> = 0 and every a<sub>n</sub> = 0. Even &rarr; every b<sub>n</sub> = 0. That check is worth ten minutes of parts.</p>
+    </div>
+
+    <div class="hl" id="b10-l3">
+      <p class="step">Step 1. Read the interval</p>
+      <p class="calc">period 2L = 2 &rarr; <b>L = 1</b></p>
+      <p class="calc">angle = n&pi;x/L = n&pi;x &nbsp;,&nbsp; 1/L = 1, so the coefficients carry no fraction</p>
+      <p class="calc">f(x) = a<sub>0</sub>/2 + &Sigma;(a<sub>n</sub> cos n&pi;x + b<sub>n</sub> sin n&pi;x)</p>
+    </div>
+
+    <div class="hl" id="b10-l4">
+      <p class="step">Step 2. a<sub>0</sub></p>
+      <p class="calc">a<sub>0</sub> = &int;<sub>0</sub><sup>2</sup> (2x &minus; x<sup>2</sup>) dx = [x<sup>2</sup> &minus; x<sup>3</sup>/3]<sub>0</sub><sup>2</sup> = 4 &minus; 8/3 = 4/3</p>
+      <p class="calc">&there4; constant term = a<sub>0</sub>/2 = <b>2/3</b></p>
+    </div>
+
+    <div class="hl" id="b10-l5">
+      <p class="step">Step 3. a<sub>n</sub></p>
+      <p class="calc">a<sub>n</sub> = &int;<sub>0</sub><sup>2</sup> (2x &minus; x<sup>2</sup>) cos n&pi;x dx &nbsp;&nbsp;(by parts, twice)</p>
+      <p class="calc">the x term gives 0 &nbsp;(sine is 0 at both limits, the two cosines cancel)</p>
+      <p class="calc">the x<sup>2</sup> term gives &minus;4/(n<sup>2</sup>&pi;<sup>2</sup>)</p>
+      <p class="calc">&there4; a<sub>n</sub> = <b>&minus;4/(n<sup>2</sup>&pi;<sup>2</sup>)</b></p>
+    </div>
+
+    <div class="hl" id="b10-l6">
+      <p class="step">Step 4. b<sub>n</sub></p>
+      <p class="calc">b<sub>n</sub> = &int;<sub>0</sub><sup>2</sup> (2x &minus; x<sup>2</sup>) sin n&pi;x dx</p>
+      <p class="calc">= &minus;4/(n&pi;) + 4/(n&pi;) = <b>0</b> &nbsp;for every n</p>
+      <p class="src">Why: 2x &minus; x<sup>2</sup> is symmetric about the middle of the interval, x = 1. Anything symmetric about the middle of its interval has no sine terms.</p>
+    </div>
+
+    <div class="hl" id="b10-l7">
+      <p class="step">Step 5. Write it</p>
+      <p class="calc">f(x) = 2/3 &minus; (4/&pi;<sup>2</sup>) &Sigma; cos n&pi;x / n<sup>2</sup></p>
+      <p class="calc">= 2/3 &minus; (4/&pi;<sup>2</sup>)[cos &pi;x + cos 2&pi;x/4 + cos 3&pi;x/9 + ...]</p>
+      <p class="calc" style="margin-top:8px">&there4; <span class="fin">f(x) = 2/3 &minus; (4/&pi;<sup>2</sup>) &Sigma;<sub>n=1</sub><sup>&infin;</sup> cos(n&pi;x)/n<sup>2</sup></span></p>
+      <p class="src">Check in ten seconds: at x = 1 the function is 1, and the series gives 2/3 + 1/3 = 1.</p>
+    </div>
+
+    <div class="hl" id="b10-l8">
+      <p class="step">Your turn</p>
+      <p class="qline"><b>Q.4 b) Winter 25.</b> &nbsp;Obtain the Fourier Series Expansion for, f(x) = x<sup>3</sup> ; &minus;&pi; &lt; x &lt; &pi; &nbsp;<b>(5)</b></p>
+      <p class="src">Odd function on a symmetric interval: do the symmetry check first. Work it on paper now, then check the strip below.</p>
+    </div>
+
+    <div class="hl" id="b10-l9">
+      <p class="step">Answer strip</p>
+      <p class="calc">x<sup>3</sup> is odd &rarr; a<sub>0</sub> = 0 and every a<sub>n</sub> = 0. Only b<sub>n</sub> survives.</p>
+      <p class="calc">b<sub>n</sub> = (1/&pi;) &int;<sub>&minus;&pi;</sub><sup>&pi;</sup> x<sup>3</sup> sin nx dx = (2/&pi;) &int;<sub>0</sub><sup>&pi;</sup> x<sup>3</sup> sin nx dx</p>
+      <p class="calc">three parts &rarr; b<sub>n</sub> = 2(&minus;1)<sup>n+1</sup>(&pi;<sup>2</sup>/n &minus; 6/n<sup>3</sup>)</p>
+      <p class="calc" style="margin-top:8px">&there4; <span class="fin">x<sup>3</sup> = 2 &Sigma; (&minus;1)<sup>n+1</sup>(&pi;<sup>2</sup>/n &minus; 6/n<sup>3</sup>) sin nx</span></p>
+    </div>
+
+    <button class="play" data-play="9"><span>&#9654;</span> Play block 10 <span class="dur" data-dur="9"></span></button>
+  </section>
+
+  <!-- 11 -->
+  <section class="blk c8" id="b11" data-i="10">
+    <div class="hd"><span class="num">11</span><h2>The inverse from Cayley&ndash;Hamilton</h2></div>
+
+    <div class="hl" id="b11-l1">
+      <p class="qline"><b>Q.1 b)</b> &nbsp;Verify Cayley-Hamilton theorem and hence find A<sup>&minus;1</sup>, A = <span class="mx m3"><span>2</span><span>&minus;1</span><span>1</span><span>&minus;1</span><span>2</span><span>&minus;1</span><span>1</span><span>&minus;1</span><span>2</span></span> &nbsp;<b>(5)</b></p>
+      <p class="src">Summer 26 Q.1 b). The other three papers set the polynomial form instead, which is the block you already have.</p>
+      <p class="sol">Sol.</p>
+    </div>
+
+    <div class="box hl" id="b11-l2">
+      <span class="tag">THE CLICK</span>
+      <p class="m" style="margin:8px 0 0"><b>The theorem gives you the inverse for free.</b> Multiply the boxed rule by A<sup>&minus;1</sup> and it falls out in one line. No adjoint, no nine cofactors.</p>
+      <p class="m"><b>Two checks on the characteristic polynomial:</b> the coefficient of &lambda;<sup>2</sup> is minus the trace, and the constant term is det A.</p>
+    </div>
+
+    <div class="hl" id="b11-l3">
+      <p class="step">Step 1. The characteristic equation</p>
+      <p class="calc">|A &minus; &lambda;I| = &lambda;<sup>3</sup> &minus; 6&lambda;<sup>2</sup> + 9&lambda; &minus; 4 = 0</p>
+      <p class="calc">check: trace = 2+2+2 = 6 &nbsp;and&nbsp; det A = 4 &nbsp;&mdash; both match</p>
+      <p class="calc">= (&lambda; &minus; 1)<sup>2</sup>(&lambda; &minus; 4) &rarr; eigenvalues 1, 1, 4</p>
+    </div>
+
+    <div class="hl" id="b11-l4">
+      <p class="step">Step 2. By Cayley&ndash;Hamilton</p>
+      <p class="calc">A<sup>3</sup> &minus; 6A<sup>2</sup> + 9A &minus; 4I = 0</p>
+    </div>
+
+    <div class="hl" id="b11-l5">
+      <p class="step">Step 3. Verify</p>
+      <p class="calc">A<sup>2</sup> = <span class="mx m3"><span>6</span><span>&minus;5</span><span>5</span><span>&minus;5</span><span>6</span><span>&minus;5</span><span>5</span><span>&minus;5</span><span>6</span></span></p>
+      <p class="calc">A<sup>3</sup> = A&middot;A<sup>2</sup> = <span class="mx m3"><span>22</span><span>&minus;21</span><span>21</span><span>&minus;21</span><span>22</span><span>&minus;21</span><span>21</span><span>&minus;21</span><span>22</span></span></p>
+      <p class="calc">&there4; A<sup>3</sup> &minus; 6A<sup>2</sup> + 9A &minus; 4I = 0 &nbsp;(every entry cancels)</p>
+      <p class="src">Six matrix multiplications. Do them in a grid on the page and never carry a row in your head.</p>
+    </div>
+
+    <div class="hl" id="b11-l6">
+      <p class="step">Step 4. Multiply by A<sup>&minus;1</sup></p>
+      <p class="calc">A<sup>2</sup> &minus; 6A + 9I &minus; 4A<sup>&minus;1</sup> = 0</p>
+      <p class="calc">&there4; A<sup>&minus;1</sup> = (A<sup>2</sup> &minus; 6A + 9I) / 4</p>
+    </div>
+
+    <div class="hl" id="b11-l7">
+      <p class="step">Step 5. Substitute and finish</p>
+      <p class="calc">A<sup>2</sup> &minus; 6A + 9I = <span class="mx m3"><span>3</span><span>1</span><span>&minus;1</span><span>1</span><span>3</span><span>1</span><span>&minus;1</span><span>1</span><span>3</span></span></p>
+      <p class="calc" style="margin-top:8px">&there4; <span class="fin">A<sup>&minus;1</sup> = (1/4) <span class="mx m3"><span>3</span><span>1</span><span>&minus;1</span><span>1</span><span>3</span><span>1</span><span>&minus;1</span><span>1</span><span>3</span></span></span></p>
+      <p class="src">Divide every entry, not just the diagonal. Check one entry by hand: row 1 of A times column 1 gives 4/4 = 1.</p>
+    </div>
+
+    <div class="hl" id="b11-l8">
+      <p class="step">Your turn</p>
+      <p class="qline"><b>Not a printed question.</b> &nbsp;Find A<sup>&minus;1</sup> by Cayley-Hamilton for A = <span class="mx"><span>3</span><span>1</span><span>2</span><span>4</span></span> &nbsp;<b>(5)</b></p>
+      <p class="src">Two by two, so the polynomial is quick and it is the same three lines. Do it on paper now, then check the strip below.</p>
+    </div>
+
+    <div class="hl" id="b11-l9">
+      <p class="step">Answer strip</p>
+      <p class="calc">trace = 7, det = 12 &minus; 2 = 10 &rarr; &lambda;<sup>2</sup> &minus; 7&lambda; + 10 = 0 &rarr; A<sup>2</sup> = 7A &minus; 10I</p>
+      <p class="calc">multiply by A<sup>&minus;1</sup>: A &minus; 7I + 10A<sup>&minus;1</sup> = 0 &rarr; A<sup>&minus;1</sup> = (7I &minus; A)/10</p>
+      <p class="calc">7I &minus; A = <span class="mx"><span>4</span><span>&minus;1</span><span>&minus;2</span><span>3</span></span></p>
+      <p class="calc" style="margin-top:8px">&there4; <span class="fin">A<sup>&minus;1</sup> = (1/10) <span class="mx"><span>4</span><span>&minus;1</span><span>&minus;2</span><span>3</span></span></span></p>
+    </div>
+
+    <button class="play" data-play="10"><span>&#9654;</span> Play block 11 <span class="dur" data-dur="10"></span></button>
+  </section>
+
   <p class="note">Audio plays from the page itself. Once it starts, you can lock the screen and it keeps going.</p>
 </div>
 
@@ -513,9 +711,12 @@
     "5 · 2A: Q8a — independent of a",
     "6 · 2B: Q6b — Beta",
     "7 · Rank",
-    "8 · The harmonic table"
+    "8 · The harmonic table",
+    "9 · The log integral",
+    "10 · The full Fourier series",
+    "11 · The inverse from Cayley–Hamilton"
   ];
-  var SRC = ["01.mp3","02.mp3","03.mp3","04.mp3","05.mp3","06.mp3","07.mp3","08.mp3"];
+  var SRC = ["01.mp3","02.mp3","03.mp3","04.mp3","05.mp3","06.mp3","07.mp3","08.mp3","09.mp3","10.mp3","11.mp3"];
 
   /* spoken-line timings, measured from the audio (silence boundaries snapped
      to the sentence model). [start seconds, element id] in order. */
@@ -527,7 +728,10 @@
     [[0,"b5-l1"],[17.58,"b5-l2"],[24.84,"b5-l3"],[37.61,"b5-l4"],[60.81,"b5-l5"],[72.65,"b5-l6"],[76.69,"b5-l7"]],
     [[0,"b6-l1"],[9.57,"b6-l2"],[15.34,"b6-l3"],[20.52,"b6-l4"],[27.44,"b6-l5"],[50.76,"b6-l6"],[65.33,"b6-l7"],[76.48,"b6-l8"]],
     [[0,"b7-l1"],[17.45,"b7-l2"],[50.48,"b7-l3"],[55.09,"b7-l4"],[70.88,"b7-l5"],[90.36,"b7-l6"],[115.52,"b7-l7"],[127.61,"b7-l8"]],
-    [[0,"b8-l1"],[32.55,"b8-l2"],[93.54,"b8-l3"],[107.27,"b8-l4"],[148.05,"b8-l5"],[202.1,"b8-l6"],[230.75,"b8-l7"],[265.7,"b8-l8"]]
+    [[0,"b8-l1"],[32.55,"b8-l2"],[93.54,"b8-l3"],[107.27,"b8-l4"],[148.05,"b8-l5"],[202.1,"b8-l6"],[230.75,"b8-l7"],[265.7,"b8-l8"]],
+    [[0,"b9-l1"],[17.92,"b9-l2"],[44.67,"b9-l3"],[55.88,"b9-l4"],[69.58,"b9-l5"],[93.2,"b9-l6"],[110.08,"b9-l7"],[148.87,"b9-l8"],[166.36,"b9-l9"]],
+    [[0,"b10-l1"],[18.74,"b10-l2"],[63.59,"b10-l3"],[78.45,"b10-l4"],[100.3,"b10-l5"],[125.86,"b10-l6"],[167.76,"b10-l7"],[205.04,"b10-l8"],[225.95,"b10-l9"]],
+    [[0,"b11-l1"],[21.88,"b11-l2"],[47.86,"b11-l3"],[82.46,"b11-l4"],[94.29,"b11-l5"],[115.95,"b11-l6"],[132.44,"b11-l7"],[170.0,"b11-l8"],[186.2,"b11-l9"]]
   ];
 
   var a = document.getElementById("player");
@@ -548,7 +752,7 @@
   };
 
   var cur = 0, mode = "all", rate = 1, scrubbing = false, playing = false;
-  var durations = [null,null,null,null,null,null,null,null];
+  var durations = [null,null,null,null,null,null,null,null,null,null,null];
   var litId = null;
 
   function fmt(t){
@@ -597,7 +801,7 @@
   function updateUI(){
     el.main.textContent = playing ? "❚❚" : "▶";
     el.allIcon.textContent = playing ? "❚❚" : "▶";
-    el.allLabel.textContent = playing ? "Pause" : "Play all eight blocks";
+    el.allLabel.textContent = playing ? "Pause" : "Play all eleven blocks";
     el.nowTitle.textContent = (playing || a.currentTime > 0) ? TITLES[cur] : "Ready";
     var d = durations[cur] || a.duration || 0;
     el.nowTime.textContent = fmt(a.currentTime) + " / " + fmt(d);
