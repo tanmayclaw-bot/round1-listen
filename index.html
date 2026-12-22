@@ -43,6 +43,7 @@
   .q{font-style:italic; color:#333; border-left:4px solid #c8c8c8; padding-left:10px; font-size:15.5px; margin:10px 0;}
   .mx{display:inline-grid; grid-template-columns:auto auto; gap:1px 10px; padding:2px 7px; border-left:2.5px solid var(--ink); border-right:2.5px solid var(--ink); border-radius:3px; vertical-align:middle; font-size:17px; line-height:1.15;}
   .mx span{text-align:center; min-width:18px;}
+  .mx.m3{grid-template-columns:auto auto auto; gap:1px 9px;}
   .hi{background:var(--hi); padding:0 3px; border-radius:3px;}
 
   /* exam-form working */
@@ -94,7 +95,7 @@
   <header class="top">
     <span class="kicker">ROUND 1 REVISION · LISTEN</span>
     <h1>Round 1 — Cayley–Hamilton and substitution</h1>
-    <p class="how"><b>Tap play, put the phone down, walk.</b> All six blocks read in order, straight through. The line being read lights up as it goes.</p>
+    <p class="how"><b>Tap play, put the phone down, walk.</b> All seven blocks read in order, straight through. The line being read lights up as it goes.</p>
     <button class="allbtn" id="playAll"><span id="allIcon">▶</span><span id="allLabel">Play all seven blocks</span></button>
     <p class="meta" id="totalMeta">Seven blocks</p>
   </header>
@@ -332,7 +333,7 @@
     <div class="hd"><span class="num">7</span><h2>Rank</h2></div>
 
     <div class="hl" id="b7-l1">
-      <p class="qline"><b>Q.1 a)</b> &nbsp;Find rank of the matrix A = <span class="mx"><span>1</span><span>2</span><span>3</span><span>1</span><span>4</span><span>2</span><span>2</span><span>6</span><span>5</span></span> &nbsp;<b>(5)</b></p>
+      <p class="qline"><b>Q.1 a)</b> &nbsp;Find rank of the matrix A = <span class="mx m3"><span>1</span><span>2</span><span>3</span><span>1</span><span>4</span><span>2</span><span>2</span><span>6</span><span>5</span></span> &nbsp;<b>(5)</b></p>
       <p class="src">Summer 26 Q.1 a). Winter 24, Summer 25 and Winter 25 set the same question as Q.1 a) with their own matrices.</p>
       <p class="sol">Sol.</p>
     </div>
@@ -346,20 +347,20 @@
 
     <div class="hl" id="b7-l3">
       <p class="step">Step 1. Write the matrix</p>
-      <p class="calc">A = <span class="mx"><span>1</span><span>2</span><span>3</span><span>1</span><span>4</span><span>2</span><span>2</span><span>6</span><span>5</span></span></p>
+      <p class="calc">A = <span class="mx m3"><span>1</span><span>2</span><span>3</span><span>1</span><span>4</span><span>2</span><span>2</span><span>6</span><span>5</span></span></p>
     </div>
 
     <div class="hl" id="b7-l4">
       <p class="step">Step 2. Clear the first column</p>
       <p class="calc">R&#8322; &rarr; R&#8322; &minus; R&#8321; &nbsp;:&nbsp; [0 &nbsp;2 &nbsp;&minus;1]</p>
       <p class="calc">R&#8323; &rarr; R&#8323; &minus; 2R&#8321; &nbsp;:&nbsp; [0 &nbsp;2 &nbsp;&minus;1]</p>
-      <p class="calc">A &sim; <span class="mx"><span>1</span><span>2</span><span>3</span><span>0</span><span>2</span><span>&minus;1</span><span>0</span><span>2</span><span>&minus;1</span></span></p>
+      <p class="calc">A &sim; <span class="mx m3"><span>1</span><span>2</span><span>3</span><span>0</span><span>2</span><span>&minus;1</span><span>0</span><span>2</span><span>&minus;1</span></span></p>
     </div>
 
     <div class="hl" id="b7-l5">
       <p class="step">Step 3. Clear the second column</p>
       <p class="calc">R&#8323; &rarr; R&#8323; &minus; R&#8322; &nbsp;:&nbsp; [0 &nbsp;0 &nbsp;0]</p>
-      <p class="calc">A &sim; <span class="mx"><span>1</span><span>2</span><span>3</span><span>0</span><span>2</span><span>&minus;1</span><span>0</span><span>0</span><span>0</span></span> &nbsp;<span style="font-size:15px">(echelon form)</span></p>
+      <p class="calc">A &sim; <span class="mx m3"><span>1</span><span>2</span><span>3</span><span>0</span><span>2</span><span>&minus;1</span><span>0</span><span>0</span><span>0</span></span> &nbsp;<span style="font-size:15px">(echelon form)</span></p>
       <p class="calc">The rows have stopped changing. <b>Stop here.</b></p>
     </div>
 
@@ -371,7 +372,7 @@
 
     <div class="hl" id="b7-l7">
       <p class="step">Your turn</p>
-      <p class="qline"><b>Q.1 a) Winter 25.</b> &nbsp;Find the rank of the matrix A = <span class="mx"><span>1</span><span>2</span><span>2</span><span>2</span><span>2</span><span>3</span><span>1</span><span>&minus;1</span><span>3</span></span> &nbsp;<b>(5)</b></p>
+      <p class="qline"><b>Q.1 a) Winter 25.</b> &nbsp;Find the rank of the matrix A = <span class="mx m3"><span>1</span><span>2</span><span>2</span><span>2</span><span>2</span><span>3</span><span>1</span><span>&minus;1</span><span>3</span></span> &nbsp;<b>(5)</b></p>
       <p class="src">Do it on paper now, then check the strip below.</p>
     </div>
 
